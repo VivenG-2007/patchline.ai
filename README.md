@@ -1,4 +1,4 @@
-# HackWave AI (Patchline)
+# HackWave AI (Patchline ai)
 
 AI-reviewed vulnerability scanning with human-approved, tested pull requests. **1 Next.js frontend + 3 independent microservices**, wired together with JWT auth, Redis, Supabase, MongoDB, and Azure Blob Storage — fully configured for **Render.com** deployment.
 
